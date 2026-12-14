@@ -13,24 +13,29 @@
 
 ## 📱 Descargar para Android
 
-[⬇️ Alify para Android · APK 0.1.17](./downloads/Alify-Android-0.1.17.apk?raw=true)
+[⬇️ Alify para Android · APK 0.1.18](./downloads/Alify-Android-0.1.18.apk?raw=true)
 
 ## 📱 Alify para Android
+
+### Cambios en Android 0.1.18
+
+- **Portada fija al reproducir.** Se corrigió el desplazamiento automático que bajaba hacia la letra al activarse el siguiente verso LRC; ahora la lista de letra se desplaza de forma interna sin mover la portada ni los controles de la vista **Now Playing**.
+- **Miniatura en el minirreproductor.** La barra inferior ahora muestra la portada de la canción (o el logotipo de Alify cuando no hay portada) junto al título y artista para abrir la vista **Now Playing** con un toque.
 
 ### Cambios en Android 0.1.17
 
 - **Vista Now Playing.** Al tocar cualquier canción o el minirreproductor se abre la pantalla completa de reproducción con portada grande, título y artista, barra de progreso interactiva con tiempos (`0:03 / 3:25`), controles centrados de anterior, pausa y siguiente, botón de favoritos y acceso directo a opciones y cola.
 - **Letras karaoke sincronizadas.** Muestra la línea activa en vivo debajo de los controles y una tarjeta inferior con letras LRC sincronizadas que se iluminan en tiempo real siguiendo el ritmo de la canción, con desplazamiento automático y toque en cualquier verso para saltar a ese momento.
 
-Abre [Alify para Android 0.1.17](./downloads/Alify-Android-0.1.17.apk?raw=true) y pulsa **Instalar**. El APK requiere Android 7.0 o posterior (API 24), un dispositivo ARM de 32 o 64 bits o x86-64 y espacio para el APK de aproximadamente 61 MB, la aplicación instalada y tu música. Para encontrar tus audios, concede el permiso de música y audio. Internet es necesario para migraciones y búsquedas de portada o letra.
+Abre [Alify para Android 0.1.18](./downloads/Alify-Android-0.1.18.apk?raw=true) y pulsa **Instalar**. El APK requiere Android 7.0 o posterior (API 24), un dispositivo ARM de 32 o 64 bits o x86-64 y espacio para el APK de aproximadamente 61 MB, la aplicación instalada y tu música. Para encontrar tus audios, concede el permiso de música y audio. Internet es necesario para migraciones y búsquedas de portada o letra.
 
 🔐 **Privacidad y seguridad.** Tu música, tus preferencias y tus estadísticas de escucha se guardan en el dispositivo. Al usar migraciones o búsquedas en Internet, Alify se conecta a los servicios necesarios para obtener música, portadas y letras. El código está disponible en este repositorio para su revisión.
 
 Android puede mostrar una advertencia al instalar un APK fuera de Google Play. Windows SmartScreen también puede advertir sobre un instalador de un editor no reconocido. Estas advertencias dependen de la firma y la reputación del archivo. Descarga Alify desde este repositorio y verifica el archivo antes de instalarlo. El APK se firma con una clave local de desarrollo y no cuenta con una certificación independiente de ausencia de malware.
 
-**SHA-256 del APK 0.1.17**
+**SHA-256 del APK 0.1.18**
 
-`10F8E7F810C45DBF20D1A29A6BFECC77EA164E82779E52E20176B1CDD51E7B2F`
+`421FDA5219BEC0C1CD5E413A0C5510C552E7A7E4A041DF43C750AA26E9D22858`
 
 - **Audios del dispositivo.** Al abrir Alify, concede el permiso de música y audio. En **Playlist** verás los archivos que Android ha indexado en el almacenamiento compartido y en las tarjetas montadas. Pulsa **Volver a buscar** después de copiar música nueva.
 - **Mi biblioteca.** Toca el corazón de una canción para guardarla. El interruptor de la playlist te permite incluir todos los audios encontrados en la **Reproducción global**. Empieza desactivado.
